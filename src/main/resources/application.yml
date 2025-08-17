@@ -1,0 +1,14 @@
+spring:
+  messages:
+    basename: messages
+    encoding: UTF-8
+    cache-duration: 3600s
+  mvc:
+    locale: en_US
+    locale-resolver: accept-header
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
